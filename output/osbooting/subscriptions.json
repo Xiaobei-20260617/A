@@ -1492,5 +1492,14 @@
       "clash": "https://freenode.osbooting.com/nodefiles/20261129STYJ.yaml",
       "v2ray": "https://freenode.osbooting.com/nodefiles/20261129DJPV.txt"
     }
+  },
+  {
+    "date": "1130",
+    "sort_key": "20261130",
+    "extra": "",
+    "urls": {
+      "clash": "https://freenode.osbooting.com/nodefiles/20261130ZNPT.yaml",
+      "v2ray": "https://freenode.osbooting.com/nodefiles/20261130CIJX.txt"
+    }
   }
 ]
