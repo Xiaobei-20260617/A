@@ -1,3 +1,3 @@
-# osbooting (freenode.osbooting.com) 最新订阅 (1130)
-https://freenode.osbooting.com/nodefiles/20261130ZNPT.yaml
-https://freenode.osbooting.com/nodefiles/20261130CIJX.txt
+# osbooting (freenode.osbooting.com) 最新订阅 (1201)
+https://freenode.osbooting.com/nodefiles/20261201YAVQ.yaml
+https://freenode.osbooting.com/nodefiles/20261201JUFD.txt

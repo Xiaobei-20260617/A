@@ -1501,5 +1501,14 @@
       "clash": "https://freenode.osbooting.com/nodefiles/20261130ZNPT.yaml",
       "v2ray": "https://freenode.osbooting.com/nodefiles/20261130CIJX.txt"
     }
+  },
+  {
+    "date": "1201",
+    "sort_key": "20261201",
+    "extra": "",
+    "urls": {
+      "clash": "https://freenode.osbooting.com/nodefiles/20261201YAVQ.yaml",
+      "v2ray": "https://freenode.osbooting.com/nodefiles/20261201JUFD.txt"
+    }
   }
 ]
