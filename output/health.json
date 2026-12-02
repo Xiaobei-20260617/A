@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T13:49:59Z",
+  "timestamp": "2026-12-02T12:11:56Z",
   "sources": {
     "fproxies": {
       "status": "failed",
@@ -19,6 +19,12 @@
       "size_kb": 163.3,
       "error": ""
     },
+    "clashfree": {
+      "status": "ok",
+      "nodes": 1,
+      "size_kb": 622.0,
+      "error": ""
+    },
     "bestclash": {
       "status": "ok",
       "nodes": 3,
@@ -27,20 +33,26 @@
     },
     "au1rxx": {
       "status": "ok",
-      "nodes": 468,
-      "size_kb": 659.8,
+      "nodes": 457,
+      "size_kb": 675.1,
+      "error": ""
+    },
+    "v2rayfree": {
+      "status": "ok",
+      "nodes": 0,
+      "size_kb": 0.0,
       "error": ""
     },
     "ruk1ng": {
       "status": "ok",
-      "nodes": 35,
-      "size_kb": 36.2,
+      "nodes": 26,
+      "size_kb": 33.2,
       "error": ""
     },
     "ruk1ng_v2ray": {
       "status": "ok",
-      "nodes": 29,
-      "size_kb": 6.2,
+      "nodes": 23,
+      "size_kb": 4.7,
       "error": ""
     },
     "ovmvo": {
@@ -64,30 +76,30 @@
     "ts_sf_fly": {
       "status": "ok",
       "nodes": 0,
-      "size_kb": 244.0,
+      "size_kb": 242.1,
       "error": ""
     },
     "free18": {
       "status": "ok",
       "nodes": 0,
-      "size_kb": 163.3,
+      "size_kb": 159.8,
       "error": ""
     },
     "automerge": {
       "status": "ok",
-      "nodes": 141,
-      "size_kb": 475.2,
+      "nodes": 120,
+      "size_kb": 480.1,
       "error": ""
     },
     "nomorewalls": {
       "status": "ok",
-      "nodes": 380,
-      "size_kb": 84.7,
+      "nodes": 416,
+      "size_kb": 89.1,
       "error": ""
     },
     "pawdroid": {
       "status": "ok",
-      "nodes": 12,
+      "nodes": 10,
       "size_kb": 3.7,
       "error": ""
     },
@@ -111,8 +123,8 @@
     },
     "barabama_nodev2ray.com": {
       "status": "ok",
-      "nodes": 4096,
-      "size_kb": 1009.7,
+      "nodes": 854,
+      "size_kb": 224.5,
       "error": ""
     },
     "barabama_naidounode.com": {
@@ -147,14 +159,14 @@
     },
     "shaoyouvip": {
       "status": "ok",
-      "nodes": 5,
-      "size_kb": 5.0,
+      "nodes": 8,
+      "size_kb": 5.7,
       "error": ""
     }
   },
   "summary": {
-    "total": 25,
-    "ok": 23,
+    "total": 27,
+    "ok": 25,
     "failed": 2
   }
 }
