@@ -1519,5 +1519,14 @@
       "clash": "https://freenode.osbooting.com/nodefiles/20261203EHWI.yaml",
       "v2ray": "https://freenode.osbooting.com/nodefiles/20261203QHFD.txt"
     }
+  },
+  {
+    "date": "1204",
+    "sort_key": "20261204",
+    "extra": "",
+    "urls": {
+      "clash": "https://freenode.osbooting.com/nodefiles/20261204PTNZ.yaml",
+      "v2ray": "https://freenode.osbooting.com/nodefiles/20261204IVHG.txt"
+    }
   }
 ]
