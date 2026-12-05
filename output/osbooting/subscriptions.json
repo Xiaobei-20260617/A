@@ -1528,5 +1528,14 @@
       "clash": "https://freenode.osbooting.com/nodefiles/20261204OZBQ.yaml",
       "v2ray": "https://freenode.osbooting.com/nodefiles/20261204RFCM.txt"
     }
+  },
+  {
+    "date": "1205",
+    "sort_key": "20261205",
+    "extra": "",
+    "urls": {
+      "clash": "https://freenode.osbooting.com/nodefiles/20261205XSYT.yaml",
+      "v2ray": "https://freenode.osbooting.com/nodefiles/20261205ZWCE.txt"
+    }
   }
 ]

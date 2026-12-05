@@ -1,3 +1,3 @@
-# osbooting (freenode.osbooting.com) 最新订阅 (1204)
-https://freenode.osbooting.com/nodefiles/20261204OZBQ.yaml
-https://freenode.osbooting.com/nodefiles/20261204RFCM.txt
+# osbooting (freenode.osbooting.com) 最新订阅 (1205)
+https://freenode.osbooting.com/nodefiles/20261205XSYT.yaml
+https://freenode.osbooting.com/nodefiles/20261205ZWCE.txt
