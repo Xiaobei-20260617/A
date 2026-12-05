@@ -1,55 +1,34 @@
 proxies:
-    - client-fingerprint: firefox
-      grpc-opts:
-        grpc-mode: gun
-        grpc-service-name: 9de69a52a650
-      name: "\U0001F1F5\U0001F1F1PL_1|1.1MB/s"
-      network: grpc
+    - name: "\U0001F1EC\U0001F1E7GB_1|1.0MB/s"
+      network: ws
+      password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
       port: 443
-      reality-opts:
-        public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
-        short-id: 761e084bfa7e0c78
-      server: 153.56.231.249
-      servername: b1fca7g.pl11.hopnode.icu
-      tls: true
-      type: vless
-      udp: true
-      uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1F2\U0001F1FEMY_1|4.3MB/s"
-      network: tcp
-      port: "50022"
-      reality-opts:
-        public-key: o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs
-        short-id: 0e27c135
-      server: my-kajang-01.822997.xyz
-      servername: apple.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 31860780-52e5-4778-883f-899b6a478a0e
-      xudp: true
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1F2\U0001F1FEMY_2|4.5MB/s"
-      network: raw
-      port: "50022"
-      reality-opts:
-        public-key: o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs
-        short-id: 0e27c135
-      server: my-kajang-01.822997.xyz
-      servername: apple.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 31860780-52e5-4778-883f-899b6a478a0e
-      xudp: true
-    - name: "\U0001F1E9\U0001F1EADE_1|1.0MB/s"
-      port: 443
-      server: 172.64.69.89
+      server: eukhost.com
       skip-cert-verify: true
-      tls: true
-      type: http
+      sni: 0o3vr2n5k2.bpuk2026.top
+      type: trojan
       udp: true
+      ws-opts:
+        headers:
+            Host: 0o3vr2n5k2.bpuk2026.top
+        path: /images
+    - name: "\U0001F1ED\U0001F1F0HK_1|1.1MB/s"
+      network: ws
+      password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+      port: 443
+      server: 43651efe.cf.877774.xyz
+      skip-cert-verify: true
+      sni: hkk-2-8hhh.ccc3cosmo.top
+      type: trojan
+      udp: true
+      ws-opts:
+        headers:
+            Host: hkk-2-8hhh.ccc3cosmo.top
+        path: /images
+    - name: "\U0001F1ED\U0001F1F0HK_2|2.9MB/s"
+      password: admin
+      port: "8899"
+      server: 47.242.19.215
+      skip-cert-verify: true
+      type: socks5
+      username: admin
