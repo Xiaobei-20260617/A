@@ -1546,5 +1546,14 @@
       "clash": "https://freenode.osbooting.com/nodefiles/20261206CWSG.yaml",
       "v2ray": "https://freenode.osbooting.com/nodefiles/20261206DUEK.txt"
     }
+  },
+  {
+    "date": "1207",
+    "sort_key": "20261207",
+    "extra": "",
+    "urls": {
+      "clash": "https://freenode.osbooting.com/nodefiles/20261207XLAG.yaml",
+      "v2ray": "https://freenode.osbooting.com/nodefiles/20261207UGRE.txt"
+    }
   }
 ]
