@@ -56,7 +56,7 @@ dns:
 proxy-providers:
   provider:
     type: http
-    url: "https://freenode.osbooting.com/nodefiles/20261208FKLR.yaml"
+    url: "https://freenode.osbooting.com/nodefiles/20261209DIFA.yaml"
     interval: 3600
     path: ./proxy_providers/osbooting.yaml
     health-check:
