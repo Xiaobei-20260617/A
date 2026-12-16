@@ -1,3 +1,3 @@
-# osbooting (freenode.osbooting.com) 最新订阅 (1214)
-https://freenode.osbooting.com/nodefiles/20261214WLIA.yaml
-https://freenode.osbooting.com/nodefiles/20261214WSEA.txt
+# osbooting (freenode.osbooting.com) 最新订阅 (1215)
+https://freenode.osbooting.com/nodefiles/20261215ADPT.yaml
+https://freenode.osbooting.com/nodefiles/20261215CNYH.txt
