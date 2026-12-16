@@ -1708,5 +1708,14 @@
       "clash": "https://free.datiya.com/uploads/20261215-clash.yaml",
       "v2ray": "https://free.datiya.com/uploads/20261215-v2ray.txt"
     }
+  },
+  {
+    "date": "1216",
+    "sort_key": "20261216",
+    "extra": "",
+    "urls": {
+      "clash": "https://free.datiya.com/uploads/20261216-clash.yaml",
+      "v2ray": "https://free.datiya.com/uploads/20261216-v2ray.txt"
+    }
   }
 ]
