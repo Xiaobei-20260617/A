@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T15:56:39Z",
+  "timestamp": "2026-12-17T20:17:29Z",
   "sources": {
     "fproxies": {
       "status": "failed",
@@ -27,8 +27,8 @@
     },
     "au1rxx": {
       "status": "ok",
-      "nodes": 176,
-      "size_kb": 660.4,
+      "nodes": 166,
+      "size_kb": 659.9,
       "error": ""
     },
     "ruk1ng": {
@@ -75,20 +75,20 @@
     },
     "automerge": {
       "status": "ok",
-      "nodes": 103,
-      "size_kb": 486.0,
+      "nodes": 102,
+      "size_kb": 487.8,
       "error": ""
     },
     "nomorewalls": {
       "status": "ok",
-      "nodes": 396,
-      "size_kb": 93.0,
+      "nodes": 407,
+      "size_kb": 97.0,
       "error": ""
     },
     "pawdroid": {
       "status": "ok",
-      "nodes": 15,
-      "size_kb": 6.0,
+      "nodes": 17,
+      "size_kb": 5.9,
       "error": ""
     },
     "barabama": {
