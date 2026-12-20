@@ -1542,5 +1542,13 @@
     "urls": {
       "v2ray": "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/v202612201"
     }
+  },
+  {
+    "date": "1221",
+    "sort_key": "202612211",
+    "extra": "v2rayfree 链接 (202612211)",
+    "urls": {
+      "v2ray": "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/v202612211"
+    }
   }
 ]
