@@ -1,2 +1,2 @@
-# clashfree (free-nodes/clashfree) 最新订阅 (1223)
-https://raw.githubusercontent.com/free-nodes/clashfree/main/clash20261223.yml
+# clashfree (free-nodes/clashfree) 最新订阅 (1224)
+https://raw.githubusercontent.com/free-nodes/clashfree/main/clash20261224.yml
