@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-23T04:30:49Z",
+  "timestamp": "2026-12-23T11:57:43Z",
   "sources": {
     "fproxies": {
-      "status": "failed",
-      "nodes": 0,
-      "size_kb": 0,
+      "status": "ok",
+      "nodes": 149,
+      "size_kb": 223.8,
       "error": ""
     },
     "datiya": {
@@ -19,12 +19,6 @@
       "size_kb": 7.7,
       "error": ""
     },
-    "clashfree": {
-      "status": "ok",
-      "nodes": 1,
-      "size_kb": 622.6,
-      "error": ""
-    },
     "bestclash": {
       "status": "ok",
       "nodes": 3,
@@ -33,26 +27,20 @@
     },
     "au1rxx": {
       "status": "ok",
-      "nodes": 95,
-      "size_kb": 715.3,
-      "error": ""
-    },
-    "v2rayfree": {
-      "status": "ok",
-      "nodes": 0,
-      "size_kb": 0.0,
+      "nodes": 100,
+      "size_kb": 704.6,
       "error": ""
     },
     "ruk1ng": {
       "status": "ok",
-      "nodes": 220,
-      "size_kb": 227.4,
+      "nodes": 227,
+      "size_kb": 159.5,
       "error": ""
     },
     "ruk1ng_v2ray": {
       "status": "ok",
-      "nodes": 198,
-      "size_kb": 49.1,
+      "nodes": 162,
+      "size_kb": 35.6,
       "error": ""
     },
     "ovmvo": {
@@ -76,7 +64,7 @@
     "ts_sf_fly": {
       "status": "ok",
       "nodes": 0,
-      "size_kb": 241.6,
+      "size_kb": 243.7,
       "error": ""
     },
     "free18": {
@@ -87,20 +75,20 @@
     },
     "automerge": {
       "status": "ok",
-      "nodes": 134,
-      "size_kb": 502.7,
+      "nodes": 145,
+      "size_kb": 487.5,
       "error": ""
     },
     "nomorewalls": {
       "status": "ok",
-      "nodes": 447,
-      "size_kb": 98.5,
+      "nodes": 441,
+      "size_kb": 96.6,
       "error": ""
     },
     "pawdroid": {
       "status": "ok",
-      "nodes": 8,
-      "size_kb": 2.8,
+      "nodes": 7,
+      "size_kb": 2.4,
       "error": ""
     },
     "barabama": {
@@ -123,8 +111,8 @@
     },
     "barabama_nodev2ray.com": {
       "status": "ok",
-      "nodes": 4395,
-      "size_kb": 1162.5,
+      "nodes": 633,
+      "size_kb": 209.0,
       "error": ""
     },
     "barabama_naidounode.com": {
@@ -165,8 +153,8 @@
     }
   },
   "summary": {
-    "total": 27,
-    "ok": 25,
-    "failed": 2
+    "total": 25,
+    "ok": 24,
+    "failed": 1
   }
 }
