@@ -1590,5 +1590,13 @@
     "urls": {
       "clash": "https://raw.githubusercontent.com/free-nodes/clashfree/main/clash20261224.yml"
     }
+  },
+  {
+    "date": "1225",
+    "sort_key": "20261225",
+    "extra": "",
+    "urls": {
+      "clash": "https://raw.githubusercontent.com/free-nodes/clashfree/main/clash20261225.yml"
+    }
   }
 ]
