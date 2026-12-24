@@ -1699,5 +1699,14 @@
       "clash": "https://freenode.osbooting.com/nodefiles/20261223NJZY.yaml",
       "v2ray": "https://freenode.osbooting.com/nodefiles/20261223USQB.txt"
     }
+  },
+  {
+    "date": "1224",
+    "sort_key": "20261224",
+    "extra": "",
+    "urls": {
+      "clash": "https://freenode.osbooting.com/nodefiles/20261224BLFO.yaml",
+      "v2ray": "https://freenode.osbooting.com/nodefiles/20261224EKZF.txt"
+    }
   }
 ]

@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-23T23:37:47Z",
+  "timestamp": "2026-12-24T04:38:00Z",
   "sources": {
     "fproxies": {
-      "status": "ok",
-      "nodes": 149,
-      "size_kb": 223.8,
+      "status": "failed",
+      "nodes": 0,
+      "size_kb": 0,
       "error": ""
     },
     "datiya": {
       "status": "ok",
-      "nodes": 28,
-      "size_kb": 191.9,
+      "nodes": 22,
+      "size_kb": 189.7,
       "error": ""
     },
     "osbooting": {
@@ -33,8 +33,8 @@
     },
     "au1rxx": {
       "status": "ok",
-      "nodes": 78,
-      "size_kb": 701.8,
+      "nodes": 85,
+      "size_kb": 700.3,
       "error": ""
     },
     "v2rayfree": {
@@ -45,14 +45,14 @@
     },
     "ruk1ng": {
       "status": "ok",
-      "nodes": 227,
-      "size_kb": 159.5,
+      "nodes": 236,
+      "size_kb": 166.4,
       "error": ""
     },
     "ruk1ng_v2ray": {
       "status": "ok",
-      "nodes": 162,
-      "size_kb": 35.6,
+      "nodes": 165,
+      "size_kb": 34.8,
       "error": ""
     },
     "ovmvo": {
@@ -87,14 +87,14 @@
     },
     "automerge": {
       "status": "ok",
-      "nodes": 111,
-      "size_kb": 459.9,
+      "nodes": 110,
+      "size_kb": 458.6,
       "error": ""
     },
     "nomorewalls": {
       "status": "ok",
-      "nodes": 353,
-      "size_kb": 74.9,
+      "nodes": 337,
+      "size_kb": 71.2,
       "error": ""
     },
     "pawdroid": {
@@ -166,7 +166,7 @@
   },
   "summary": {
     "total": 27,
-    "ok": 26,
-    "failed": 1
+    "ok": 25,
+    "failed": 2
   }
 }
