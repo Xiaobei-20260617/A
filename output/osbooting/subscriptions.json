@@ -1708,5 +1708,14 @@
       "clash": "https://freenode.osbooting.com/nodefiles/20261224BLFO.yaml",
       "v2ray": "https://freenode.osbooting.com/nodefiles/20261224EKZF.txt"
     }
+  },
+  {
+    "date": "1225",
+    "sort_key": "20261225",
+    "extra": "",
+    "urls": {
+      "clash": "https://freenode.osbooting.com/nodefiles/20261225WHJV.yaml",
+      "v2ray": "https://freenode.osbooting.com/nodefiles/20261225FWUI.txt"
+    }
   }
 ]
