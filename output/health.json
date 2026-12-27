@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T20:37:10Z",
+  "timestamp": "2026-12-27T00:18:41Z",
   "sources": {
     "fproxies": {
       "status": "failed",
@@ -19,12 +19,6 @@
       "size_kb": 7.7,
       "error": ""
     },
-    "clashfree": {
-      "status": "ok",
-      "nodes": 1,
-      "size_kb": 622.6,
-      "error": ""
-    },
     "bestclash": {
       "status": "ok",
       "nodes": 3,
@@ -33,14 +27,8 @@
     },
     "au1rxx": {
       "status": "ok",
-      "nodes": 87,
-      "size_kb": 718.4,
-      "error": ""
-    },
-    "v2rayfree": {
-      "status": "ok",
-      "nodes": 0,
-      "size_kb": 0.0,
+      "nodes": 105,
+      "size_kb": 714.8,
       "error": ""
     },
     "ruk1ng": {
@@ -87,20 +75,20 @@
     },
     "automerge": {
       "status": "ok",
-      "nodes": 276,
-      "size_kb": 498.6,
+      "nodes": 288,
+      "size_kb": 254.5,
       "error": ""
     },
     "nomorewalls": {
       "status": "ok",
-      "nodes": 352,
-      "size_kb": 49.0,
+      "nodes": 576,
+      "size_kb": 94.6,
       "error": ""
     },
     "pawdroid": {
       "status": "ok",
-      "nodes": 19,
-      "size_kb": 8.5,
+      "nodes": 18,
+      "size_kb": 8.8,
       "error": ""
     },
     "barabama": {
@@ -159,14 +147,14 @@
     },
     "shaoyouvip": {
       "status": "ok",
-      "nodes": 51,
-      "size_kb": 26.8,
+      "nodes": 50,
+      "size_kb": 30.2,
       "error": ""
     }
   },
   "summary": {
-    "total": 27,
-    "ok": 25,
+    "total": 25,
+    "ok": 23,
     "failed": 2
   }
 }
