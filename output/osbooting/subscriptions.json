@@ -1726,5 +1726,14 @@
       "clash": "https://freenode.osbooting.com/nodefiles/20261226TUCA.yaml",
       "v2ray": "https://freenode.osbooting.com/nodefiles/20261226FPXW.txt"
     }
+  },
+  {
+    "date": "1227",
+    "sort_key": "20261227",
+    "extra": "",
+    "urls": {
+      "clash": "https://freenode.osbooting.com/nodefiles/20261227BDSO.yaml",
+      "v2ray": "https://freenode.osbooting.com/nodefiles/20261227KDSB.txt"
+    }
   }
 ]
