@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T13:47:43Z",
+  "timestamp": "2026-12-27T18:40:50Z",
   "sources": {
     "fproxies": {
       "status": "failed",
@@ -33,8 +33,8 @@
     },
     "au1rxx": {
       "status": "ok",
-      "nodes": 87,
-      "size_kb": 718.7,
+      "nodes": 101,
+      "size_kb": 716.5,
       "error": ""
     },
     "v2rayfree": {
@@ -76,7 +76,7 @@
     "ts_sf_fly": {
       "status": "ok",
       "nodes": 0,
-      "size_kb": 242.2,
+      "size_kb": 242.9,
       "error": ""
     },
     "free18": {
@@ -100,7 +100,7 @@
     "pawdroid": {
       "status": "ok",
       "nodes": 20,
-      "size_kb": 8.7,
+      "size_kb": 8.5,
       "error": ""
     },
     "barabama": {
@@ -159,8 +159,8 @@
     },
     "shaoyouvip": {
       "status": "ok",
-      "nodes": 5,
-      "size_kb": 1.8,
+      "nodes": 54,
+      "size_kb": 26.2,
       "error": ""
     }
   },
