@@ -1,2 +1,2 @@
-# v2rayfree (free-nodes/v2rayfree) 最新订阅 (1228)
-https://raw.githubusercontent.com/free-nodes/v2rayfree/main/v202612281
+# v2rayfree (free-nodes/v2rayfree) 最新订阅 (1229)
+https://raw.githubusercontent.com/free-nodes/v2rayfree/main/v202612291
