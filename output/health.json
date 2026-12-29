@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T21:18:51Z",
+  "timestamp": "2026-12-29T03:52:14Z",
   "sources": {
     "fproxies": {
       "status": "failed",
@@ -9,8 +9,8 @@
     },
     "datiya": {
       "status": "ok",
-      "nodes": 26,
-      "size_kb": 191.5,
+      "nodes": 29,
+      "size_kb": 193.2,
       "error": ""
     },
     "osbooting": {
@@ -87,20 +87,20 @@
     },
     "automerge": {
       "status": "ok",
-      "nodes": 278,
-      "size_kb": 509.4,
+      "nodes": 280,
+      "size_kb": 449.0,
       "error": ""
     },
     "nomorewalls": {
       "status": "ok",
-      "nodes": 553,
-      "size_kb": 89.7,
+      "nodes": 552,
+      "size_kb": 86.6,
       "error": ""
     },
     "pawdroid": {
       "status": "ok",
-      "nodes": 11,
-      "size_kb": 4.1,
+      "nodes": 16,
+      "size_kb": 5.2,
       "error": ""
     },
     "barabama": {
@@ -159,8 +159,8 @@
     },
     "shaoyouvip": {
       "status": "ok",
-      "nodes": 66,
-      "size_kb": 25.2,
+      "nodes": 52,
+      "size_kb": 32.7,
       "error": ""
     }
   },
