@@ -1753,5 +1753,14 @@
       "clash": "https://freenode.osbooting.com/nodefiles/20261229DEYO.yaml",
       "v2ray": "https://freenode.osbooting.com/nodefiles/20261229WMZQ.txt"
     }
+  },
+  {
+    "date": "1230",
+    "sort_key": "20261230",
+    "extra": "",
+    "urls": {
+      "clash": "https://freenode.osbooting.com/nodefiles/20261230WZAD.yaml",
+      "v2ray": "https://freenode.osbooting.com/nodefiles/20261230AEPF.txt"
+    }
   }
 ]
