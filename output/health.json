@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-30T08:12:48Z",
+  "timestamp": "2026-12-30T16:21:34Z",
   "sources": {
     "fproxies": {
-      "status": "ok",
-      "nodes": 149,
-      "size_kb": 223.8,
+      "status": "failed",
+      "nodes": 0,
+      "size_kb": 0,
       "error": ""
     },
     "datiya": {
@@ -19,12 +19,6 @@
       "size_kb": 7.7,
       "error": ""
     },
-    "clashfree": {
-      "status": "ok",
-      "nodes": 1,
-      "size_kb": 622.6,
-      "error": ""
-    },
     "bestclash": {
       "status": "ok",
       "nodes": 3,
@@ -35,12 +29,6 @@
       "status": "ok",
       "nodes": 95,
       "size_kb": 723.3,
-      "error": ""
-    },
-    "v2rayfree": {
-      "status": "ok",
-      "nodes": 0,
-      "size_kb": 0.0,
       "error": ""
     },
     "ruk1ng": {
@@ -76,7 +64,7 @@
     "ts_sf_fly": {
       "status": "ok",
       "nodes": 0,
-      "size_kb": 243.3,
+      "size_kb": 242.7,
       "error": ""
     },
     "free18": {
@@ -93,14 +81,14 @@
     },
     "nomorewalls": {
       "status": "ok",
-      "nodes": 604,
-      "size_kb": 99.1,
+      "nodes": 560,
+      "size_kb": 91.5,
       "error": ""
     },
     "pawdroid": {
       "status": "ok",
-      "nodes": 8,
-      "size_kb": 2.7,
+      "nodes": 5,
+      "size_kb": 2.2,
       "error": ""
     },
     "barabama": {
@@ -123,8 +111,8 @@
     },
     "barabama_nodev2ray.com": {
       "status": "ok",
-      "nodes": 11100,
-      "size_kb": 2705.4,
+      "nodes": 12080,
+      "size_kb": 2949.7,
       "error": ""
     },
     "barabama_naidounode.com": {
@@ -159,14 +147,14 @@
     },
     "shaoyouvip": {
       "status": "ok",
-      "nodes": 12,
-      "size_kb": 9.9,
+      "nodes": 2,
+      "size_kb": 2.2,
       "error": ""
     }
   },
   "summary": {
-    "total": 27,
-    "ok": 26,
-    "failed": 1
+    "total": 25,
+    "ok": 23,
+    "failed": 2
   }
 }
