@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T17:59:39Z",
+  "timestamp": "2026-12-31T23:21:21Z",
   "sources": {
     "fproxies": {
       "status": "failed",
@@ -93,14 +93,14 @@
     },
     "nomorewalls": {
       "status": "ok",
-      "nodes": 524,
-      "size_kb": 82.4,
+      "nodes": 545,
+      "size_kb": 85.1,
       "error": ""
     },
     "pawdroid": {
       "status": "ok",
-      "nodes": 8,
-      "size_kb": 2.9,
+      "nodes": 6,
+      "size_kb": 2.0,
       "error": ""
     },
     "barabama": {
@@ -159,8 +159,8 @@
     },
     "shaoyouvip": {
       "status": "ok",
-      "nodes": 9,
-      "size_kb": 3.3,
+      "nodes": 78,
+      "size_kb": 24.1,
       "error": ""
     }
   },
