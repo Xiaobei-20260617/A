@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T10:04:38Z",
+  "timestamp": "2026-12-31T17:59:39Z",
   "sources": {
     "fproxies": {
       "status": "failed",
@@ -22,7 +22,7 @@
     "clashfree": {
       "status": "ok",
       "nodes": 1,
-      "size_kb": 622.6,
+      "size_kb": 622.7,
       "error": ""
     },
     "bestclash": {
@@ -76,7 +76,7 @@
     "ts_sf_fly": {
       "status": "ok",
       "nodes": 0,
-      "size_kb": 242.9,
+      "size_kb": 242.8,
       "error": ""
     },
     "free18": {
@@ -87,20 +87,20 @@
     },
     "automerge": {
       "status": "ok",
-      "nodes": 285,
-      "size_kb": 498.9,
+      "nodes": 266,
+      "size_kb": 491.3,
       "error": ""
     },
     "nomorewalls": {
       "status": "ok",
-      "nodes": 553,
-      "size_kb": 86.5,
+      "nodes": 524,
+      "size_kb": 82.4,
       "error": ""
     },
     "pawdroid": {
       "status": "ok",
-      "nodes": 6,
-      "size_kb": 2.0,
+      "nodes": 8,
+      "size_kb": 2.9,
       "error": ""
     },
     "barabama": {
@@ -123,8 +123,8 @@
     },
     "barabama_nodev2ray.com": {
       "status": "ok",
-      "nodes": 12080,
-      "size_kb": 2949.7,
+      "nodes": 8180,
+      "size_kb": 2007.2,
       "error": ""
     },
     "barabama_naidounode.com": {
@@ -160,7 +160,7 @@
     "shaoyouvip": {
       "status": "ok",
       "nodes": 9,
-      "size_kb": 5.0,
+      "size_kb": 3.3,
       "error": ""
     }
   },
