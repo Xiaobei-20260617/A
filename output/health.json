@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T23:21:21Z",
+  "timestamp": "2027-01-01T03:53:53Z",
   "sources": {
     "fproxies": {
       "status": "failed",
@@ -9,8 +9,8 @@
     },
     "datiya": {
       "status": "ok",
-      "nodes": 22,
-      "size_kb": 190.5,
+      "nodes": 19,
+      "size_kb": 188.9,
       "error": ""
     },
     "osbooting": {
@@ -21,8 +21,8 @@
     },
     "clashfree": {
       "status": "ok",
-      "nodes": 1,
-      "size_kb": 622.7,
+      "nodes": 0,
+      "size_kb": 0.0,
       "error": ""
     },
     "bestclash": {
@@ -87,8 +87,8 @@
     },
     "automerge": {
       "status": "ok",
-      "nodes": 266,
-      "size_kb": 491.3,
+      "nodes": 293,
+      "size_kb": 501.0,
       "error": ""
     },
     "nomorewalls": {
@@ -99,8 +99,8 @@
     },
     "pawdroid": {
       "status": "ok",
-      "nodes": 6,
-      "size_kb": 2.0,
+      "nodes": 11,
+      "size_kb": 3.2,
       "error": ""
     },
     "barabama": {
@@ -159,8 +159,8 @@
     },
     "shaoyouvip": {
       "status": "ok",
-      "nodes": 78,
-      "size_kb": 24.1,
+      "nodes": 29,
+      "size_kb": 26.8,
       "error": ""
     }
   },
