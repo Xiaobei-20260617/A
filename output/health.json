@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T01:25:08Z",
+  "timestamp": "2027-01-02T08:01:38Z",
   "sources": {
     "fproxies": {
       "status": "ok",
@@ -76,7 +76,7 @@
     "ts_sf_fly": {
       "status": "ok",
       "nodes": 0,
-      "size_kb": 244.2,
+      "size_kb": 244.0,
       "error": ""
     },
     "free18": {
@@ -87,20 +87,20 @@
     },
     "automerge": {
       "status": "ok",
-      "nodes": 221,
-      "size_kb": 492.3,
+      "nodes": 193,
+      "size_kb": 487.3,
       "error": ""
     },
     "nomorewalls": {
       "status": "ok",
-      "nodes": 485,
-      "size_kb": 84.7,
+      "nodes": 495,
+      "size_kb": 88.0,
       "error": ""
     },
     "pawdroid": {
       "status": "ok",
-      "nodes": 20,
-      "size_kb": 7.0,
+      "nodes": 8,
+      "size_kb": 2.6,
       "error": ""
     },
     "barabama": {
@@ -159,8 +159,8 @@
     },
     "shaoyouvip": {
       "status": "ok",
-      "nodes": 73,
-      "size_kb": 25.2,
+      "nodes": 2,
+      "size_kb": 2.0,
       "error": ""
     }
   },
