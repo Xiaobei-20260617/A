@@ -1,10 +1,10 @@
 {
-  "timestamp": "2027-01-01T20:13:51Z",
+  "timestamp": "2027-01-02T01:25:08Z",
   "sources": {
     "fproxies": {
-      "status": "failed",
+      "status": "ok",
       "nodes": 0,
-      "size_kb": 0,
+      "size_kb": 0.0,
       "error": ""
     },
     "datiya": {
@@ -87,20 +87,20 @@
     },
     "automerge": {
       "status": "ok",
-      "nodes": 197,
-      "size_kb": 481.8,
+      "nodes": 221,
+      "size_kb": 492.3,
       "error": ""
     },
     "nomorewalls": {
       "status": "ok",
-      "nodes": 440,
-      "size_kb": 78.4,
+      "nodes": 485,
+      "size_kb": 84.7,
       "error": ""
     },
     "pawdroid": {
       "status": "ok",
-      "nodes": 8,
-      "size_kb": 2.5,
+      "nodes": 20,
+      "size_kb": 7.0,
       "error": ""
     },
     "barabama": {
@@ -159,14 +159,14 @@
     },
     "shaoyouvip": {
       "status": "ok",
-      "nodes": 61,
-      "size_kb": 30.0,
+      "nodes": 73,
+      "size_kb": 25.2,
       "error": ""
     }
   },
   "summary": {
     "total": 27,
-    "ok": 25,
-    "failed": 2
+    "ok": 26,
+    "failed": 1
   }
 }

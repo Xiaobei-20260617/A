@@ -1,3 +1,3 @@
-# datiya (OpenRunner/clash-freenode) 最新订阅 (0101)
-https://free.datiya.com/uploads/20270101-clash.yaml
-https://free.datiya.com/uploads/20270101-v2ray.txt
+# datiya (OpenRunner/clash-freenode) 最新订阅 (0102)
+https://free.datiya.com/uploads/20270102-clash.yaml
+https://free.datiya.com/uploads/20270102-v2ray.txt
